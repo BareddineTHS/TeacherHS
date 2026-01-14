@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teaching Resources Hub</title>
+
+  <style>
+    :root {
+      --bg: #020617;
+      --card: #0f172a;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(2,6,23,0.9);
+      backdrop-filter: blur(10px);
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      margin-left: 1.2rem;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 4rem 2rem;
+      animation: fadeUp 0.8s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1, h2, h3 { margin-bottom: 1rem; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.8rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.7rem 1.4rem;
+      background: var(--accent);
+      color: #020617;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: opacity 0.3s;
+    }
+
+    .btn:hover { opacity: 0.85; }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+    }
+
+    textarea, input {
+      width: 100%;
+      padding: 0.8rem;
+      margin-top: 0.6rem;
+      border-radius: 10px;
+      border: none;
+    }
+
+    button {
+      margin-top: 1rem;
+      padding: 0.7rem 1.5rem;
+      border: none;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #020617;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Teaching Resources</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#trainees">Teacher Trainees</a>
+    <a href="#applicants">Teaching Applicants</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h1>Welcome</h1>
+  <p>This platform provides teaching materials, training resources, and guidance for teacher trainees and future educators. Everything is organized, accessible, and free to use.</p>
+</section>
+
+<section id="trainees">
+  <h2>Teacher Trainees</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Training Materials</h3>
+      <p>Lesson plans, worksheets, observation sheets, classroom strategies, and practice materials.</p>
+      <a class="btn" href="PASTE_GOOGLE_DRIVE_LINK_HERE" target="_blank">Open Google Drive Folder</a>
+    </div>
+  </div>
+</section>
+
+<section id="applicants">
+  <h2>Teaching Applicants</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Application & Exam Prep</h3>
+      <p>Exam preparation, interview tips, sample lessons, methodology notes, and official documents.</p>
+      <a class="btn" href="PASTE_GOOGLE_DRIVE_LINK_HERE" target="_blank">Open Google Drive Folder</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>This website is maintained by a Moroccan high school English teacher. Its goal is to support trainee teachers and applicants with clear, practical, classroom-ready resources.</p>
+  <p>You can edit this text anytime and add your full name later.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Your name" />
+    <input type="email" placeholder="Your email" />
+    <textarea rows="4" placeholder="Your message"></textarea>
+    <button type="button">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 – Teaching Resources Platform</p>
+</footer>
+
+</body>
+</html>
